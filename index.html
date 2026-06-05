@@ -1,14 +1,697 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>klar-site-17</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <h1>klar-site-17</h1>
-    <p>Edit this page with Klar.</p>
-  </body>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signal & Story — Modern Product, Design, and Growth Essays</title>
+  <meta name="description" content="Signal & Story is a premium editorial blog for founders, operators, designers, and product teams building durable digital businesses.">
+  <meta name="theme-color" content="#2457ff">
+  <meta property="og:title" content="Signal & Story — Modern Product, Design, and Growth Essays">
+  <meta property="og:description" content="Sharp, practical writing on product strategy, AI-native workflows, design systems, and sustainable growth.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" data-scroll-progress></div>
+  </div>
+
+  <header class="site-header" data-header>
+    <nav class="nav container-wide" aria-label="Primary navigation">
+      <a class="logo" href="index.html#home" aria-label="Signal and Story home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 16.5c3.6-.9 5.85-3.15 6.75-6.75L13 4l1.25 5.75C15.15 13.35 17.4 15.6 21 16.5c-3.6.9-5.85 3.15-6.75 6.75L13 29l-1.25-5.75C10.85 19.65 8.6 17.4 5 16.5Z" fill="currentColor" transform="translate(-1 -4)"></path>
+            <path d="M3 7.5c1.65-.42 2.7-1.47 3.12-3.12L6.75 2l.63 2.38C7.8 6.03 8.85 7.08 10.5 7.5 8.85 7.92 7.8 8.97 7.38 10.62L6.75 13l-.63-2.38C5.7 8.97 4.65 7.92 3 7.5Z" fill="currentColor" opacity=".78"></path>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span>Signal &amp; Story</span>
+          <span>Editorial Lab</span>
+        </span>
+      </a>
+
+      <div class="nav-menu" id="nav-menu" data-nav-menu>
+        <a class="nav-link is-active" href="index.html#home" data-nav-link>Home</a>
+        <a class="nav-link" href="index.html#blog" data-nav-link>Blog</a>
+        <a class="nav-link" href="index.html#categories" data-nav-link>Categories</a>
+        <a class="nav-link" href="index.html#about" data-nav-link>About</a>
+        <a class="nav-link" href="index.html#contact" data-nav-link>Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" data-theme-toggle>
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.42-1.42M4.92 19.08l1.42-1.42m0-11.32L4.92 4.92m14.16 14.16-1.42-1.42" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z" stroke="currentColor" stroke-width="2"></path>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.2 15.8A8.5 8.5 0 0 1 8.2 3.8 8.5 8.5 0 1 0 20.2 15.8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+          </svg>
+        </button>
+        <a class="btn btn-primary btn-small nav-cta" href="index.html#newsletter">Join 42k readers</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="nav-menu" aria-expanded="false" data-menu-toggle>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid container-wide">
+        <div class="hero-content reveal">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Independent strategy notes for modern teams
+          </p>
+          <h1 class="hero-title text-balance" id="hero-title">Ideas that help ambitious teams build sharper digital products.</h1>
+          <p class="hero-description">
+            Signal &amp; Story publishes field-tested essays on product strategy, design systems, AI-native operations, and sustainable growth — written for leaders who prefer clarity over noise.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="index.html#blog">
+              Read the latest
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="index.html#newsletter">Get the briefing</a>
+          </div>
+          <div class="hero-proof" aria-label="Reader proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="80" height="80" loading="lazy">
+              <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="80" height="80" loading="lazy">
+              <img class="avatar" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="80" height="80" loading="lazy">
+              <img class="avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="80" height="80" loading="lazy">
+            </div>
+            <p class="hero-proof-text">
+              Read weekly by product founders, design leaders, and growth teams in more than 80 countries.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-stagger="1" aria-label="Editorial analytics preview">
+          <div class="hero-floating-card top">
+            <span>Weekly readers</span>
+            <strong><span data-counter data-target="42800">0</span>+</strong>
+            <span>Founders, builders, and operators</span>
+          </div>
+          <div class="hero-image-card">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Bright editorial workspace with laptops, notebooks, and product planning materials" width="900" height="1000" loading="eager">
+          </div>
+          <div class="hero-floating-card bottom">
+            <span>Signal quality</span>
+            <strong><span data-counter data-target="97">0</span>%</strong>
+            <span>Readers say each issue saves research time</span>
+            <div class="hero-mini-chart" aria-hidden="true">
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured section-tight" aria-labelledby="featured-title">
+      <div class="container-wide">
+        <div class="section-header reveal">
+          <p class="section-kicker">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Featured essay
+          </p>
+          <h2 class="text-balance" id="featured-title">The week’s most useful read.</h2>
+        </div>
+
+        <article class="featured-card card reveal">
+          <div class="featured-media">
+            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" alt="Product team reviewing roadmap notes on a glass wall" width="900" height="720" loading="lazy">
+            <div class="featured-media-overlay">
+              <div>
+                <strong>Editor’s briefing</strong>
+                <p>How high-performing product teams protect focus.</p>
+              </div>
+              <span class="badge badge-strategy">Strategy</span>
+            </div>
+          </div>
+          <div class="featured-content">
+            <span class="badge badge-strategy">Product Strategy</span>
+            <h2 class="text-balance">The operating cadence behind teams that ship without chaos.</h2>
+            <p>
+              The best product organizations do not move faster because they hold more meetings. They move faster because every ritual has a clear decision, a visible owner, and a sharper definition of progress.
+            </p>
+            <div class="author-line">
+              <img class="avatar" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="Portrait of Mara Chen" width="80" height="80" loading="lazy">
+              <div>
+                <strong>Mara Chen</strong>
+                <span>Feb 18, 2026 · 9 min read</span>
+              </div>
+            </div>
+            <a class="btn btn-secondary" href="index.html#blog">Explore related essays</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="blog" aria-labelledby="blog-title">
+      <div class="container-wide">
+        <div class="blog-toolbar reveal">
+          <div class="section-header">
+            <p class="section-kicker">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Latest articles
+            </p>
+            <h2 class="text-balance" id="blog-title">Practical essays for product-minded teams.</h2>
+            <p>Fresh analysis on the rituals, systems, and creative decisions that compound into better products.</p>
+          </div>
+          <div class="filter-tabs" aria-label="Filter articles by category">
+            <button class="filter-tab is-active" type="button" data-filter="all">All</button>
+            <button class="filter-tab" type="button" data-filter="Design">Design</button>
+            <button class="filter-tab" type="button" data-filter="Strategy">Strategy</button>
+            <button class="filter-tab" type="button" data-filter="Growth">Growth</button>
+            <button class="filter-tab" type="button" data-filter="AI">AI</button>
+          </div>
+        </div>
+
+        <div class="blog-layout">
+          <div class="blog-grid" data-blog-grid>
+            <article class="article-card reveal" data-category="Design">
+              <a class="article-link" href="index.html#newsletter" aria-label="Read Design systems are strategy documents with better typography"></a>
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Designer arranging interface components on a screen" width="640" height="420" loading="lazy">
+                <span class="badge badge-design">Design</span>
+              </div>
+              <div class="article-body">
+                <div class="meta">
+                  <span>Leah Romero</span>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <time datetime="2026-02-15">Feb 15, 2026</time>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <span>7 min read</span>
+                </div>
+                <h3>Design systems are strategy documents with better typography.</h3>
+                <p>A mature system does more than align buttons. It encodes product bets, quality standards, and the way your team wants customers to feel.</p>
+                <div class="article-footer">
+                  <span class="read-more">
+                    Read essay
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <article class="article-card reveal" data-stagger="1" data-category="AI">
+              <a class="article-link" href="index.html#newsletter" aria-label="Read What AI-native workflows actually change for operators"></a>
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Abstract AI visualization on a workstation display" width="640" height="420" loading="lazy">
+                <span class="badge badge-ai">AI</span>
+              </div>
+              <div class="article-body">
+                <div class="meta">
+                  <span>Noah Patel</span>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <time datetime="2026-02-12">Feb 12, 2026</time>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <span>8 min read</span>
+                </div>
+                <h3>What AI-native workflows actually change for operators.</h3>
+                <p>The breakthrough is not replacing judgment. It is compressing the distance between question, draft, critique, and decision.</p>
+                <div class="article-footer">
+                  <span class="read-more">
+                    Read essay
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <article class="article-card reveal" data-stagger="2" data-category="Growth">
+              <a class="article-link" href="index.html#newsletter" aria-label="Read The quiet metrics that reveal durable growth"></a>
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Analytics dashboard showing growth charts and customer metrics" width="640" height="420" loading="lazy">
+                <span class="badge badge-growth">Growth</span>
+              </div>
+              <div class="article-body">
+                <div class="meta">
+                  <span>Amelia Hart</span>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <time datetime="2026-02-09">Feb 9, 2026</time>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <span>6 min read</span>
+                </div>
+                <h3>The quiet metrics that reveal durable growth.</h3>
+                <p>Retention curves tell a story acquisition dashboards cannot. Here is how to read the signals before your funnel gets expensive.</p>
+                <div class="article-footer">
+                  <span class="read-more">
+                    Read essay
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <article class="article-card reveal" data-category="Strategy">
+              <a class="article-link" href="index.html#newsletter" aria-label="Read Roadmaps should be arguments, not calendars"></a>
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Team discussing roadmap priorities in a bright meeting room" width="640" height="420" loading="lazy">
+                <span class="badge badge-strategy">Strategy</span>
+              </div>
+              <div class="article-body">
+                <div class="meta">
+                  <span>Julian Park</span>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <time datetime="2026-02-06">Feb 6, 2026</time>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <span>10 min read</span>
+                </div>
+                <h3>Roadmaps should be arguments, not calendars.</h3>
+                <p>A roadmap is most useful when it explains what the team believes, what evidence matters, and what tradeoffs are intentional.</p>
+                <div class="article-footer">
+                  <span class="read-more">
+                    Read essay
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <article class="article-card reveal" data-stagger="1" data-category="Culture">
+              <a class="article-link" href="index.html#newsletter" aria-label="Read The meeting audit every remote team needs"></a>
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Remote team members collaborating during a video meeting" width="640" height="420" loading="lazy">
+                <span class="badge badge-culture">Culture</span>
+              </div>
+              <div class="article-body">
+                <div class="meta">
+                  <span>Iris Morgan</span>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <time datetime="2026-02-02">Feb 2, 2026</time>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <span>5 min read</span>
+                </div>
+                <h3>The meeting audit every remote team needs.</h3>
+                <p>Remove the rituals that only create motion, then redesign the remaining ones around decisions, context, and trust.</p>
+                <div class="article-footer">
+                  <span class="read-more">
+                    Read essay
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <article class="article-card reveal" data-stagger="2" data-category="Product">
+              <a class="article-link" href="index.html#newsletter" aria-label="Read Why onboarding is your product’s first promise"></a>
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Customer onboarding flow mapped across a laptop and notes" width="640" height="420" loading="lazy">
+                <span class="badge badge-product">Product</span>
+              </div>
+              <div class="article-body">
+                <div class="meta">
+                  <span>Sofia Blake</span>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <time datetime="2026-01-29">Jan 29, 2026</time>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <span>7 min read</span>
+                </div>
+                <h3>Why onboarding is your product’s first promise.</h3>
+                <p>Great onboarding does not teach every feature. It helps the right customer believe they can make progress today.</p>
+                <div class="article-footer">
+                  <span class="read-more">
+                    Read essay
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <article class="article-card reveal" data-category="Design">
+              <a class="article-link" href="index.html#newsletter" aria-label="Read The new rules of editorial interfaces"></a>
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Editorial desk with laptop, coffee, and handwritten notes" width="640" height="420" loading="lazy">
+                <span class="badge badge-design">Design</span>
+              </div>
+              <div class="article-body">
+                <div class="meta">
+                  <span>Mara Chen</span>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <time datetime="2026-01-25">Jan 25, 2026</time>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <span>6 min read</span>
+                </div>
+                <h3>The new rules of editorial interfaces.</h3>
+                <p>Readers are not looking for more chrome. They want hierarchy, rhythm, and confidence that the next click is worth it.</p>
+                <div class="article-footer">
+                  <span class="read-more">
+                    Read essay
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <article class="article-card reveal" data-stagger="1" data-category="Growth">
+              <a class="article-link" href="index.html#newsletter" aria-label="Read Community-led growth after the hype cycle"></a>
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Community workshop with people collaborating around a table" width="640" height="420" loading="lazy">
+                <span class="badge badge-growth">Growth</span>
+              </div>
+              <div class="article-body">
+                <div class="meta">
+                  <span>Amelia Hart</span>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <time datetime="2026-01-21">Jan 21, 2026</time>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <span>9 min read</span>
+                </div>
+                <h3>Community-led growth after the hype cycle.</h3>
+                <p>The strongest communities are not acquisition channels in disguise. They are places where your best customers become smarter together.</p>
+                <div class="article-footer">
+                  <span class="read-more">
+                    Read essay
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <article class="article-card reveal" data-stagger="2" data-category="AI">
+              <a class="article-link" href="index.html#newsletter" aria-label="Read A practical guide to AI research assistants"></a>
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Researcher using AI tools across multiple screens" width="640" height="420" loading="lazy">
+                <span class="badge badge-ai">AI</span>
+              </div>
+              <div class="article-body">
+                <div class="meta">
+                  <span>Noah Patel</span>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <time datetime="2026-01-18">Jan 18, 2026</time>
+                  <span class="meta-separator" aria-hidden="true"></span>
+                  <span>11 min read</span>
+                </div>
+                <h3>A practical guide to AI research assistants.</h3>
+                <p>How to create reliable research loops that synthesize sources, surface contradictions, and keep human judgment in charge.</p>
+                <div class="article-footer">
+                  <span class="read-more">
+                    Read essay
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter section" id="newsletter" aria-labelledby="newsletter-title">
+      <div class="container-wide">
+        <div class="newsletter-card card reveal">
+          <div class="newsletter-content">
+            <p class="section-kicker">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Weekly field notes
+            </p>
+            <h2 class="text-balance" id="newsletter-title">Get one sharp briefing every Friday.</h2>
+            <p>
+              Join a thoughtful readership of founders, product leaders, researchers, and designers who want practical ideas without the trend-chasing.
+            </p>
+            <div class="newsletter-proof" aria-label="Newsletter social proof">
+              <div class="proof-stat">
+                <strong><span data-counter data-target="42800">0</span>+</strong>
+                <span>Subscribers</span>
+              </div>
+              <div class="proof-stat">
+                <strong><span data-counter data-target="91">0</span>%</strong>
+                <span>Open weekly</span>
+              </div>
+              <div class="proof-stat">
+                <strong><span data-counter data-target="4">0</span> min</strong>
+                <span>Average read</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="newsletter-panel">
+            <form class="newsletter-form" action="index.html#newsletter" method="post" novalidate data-newsletter-form>
+              <div class="form-row">
+                <label class="form-label" for="newsletter-email">Work email</label>
+                <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required data-email-input>
+              </div>
+              <button class="btn btn-primary" type="submit">Subscribe free</button>
+              <p class="form-message" data-form-message aria-live="polite"></p>
+              <p class="newsletter-note">No spam. No list sharing. Unsubscribe anytime with one click.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories" aria-labelledby="categories-title">
+      <div class="container-wide">
+        <div class="section-header center reveal">
+          <p class="section-kicker">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Explore categories
+          </p>
+          <h2 class="text-balance" id="categories-title">Follow the signals that matter to your team.</h2>
+          <p>Browse by discipline and build a reading list around the decisions you are making this quarter.</p>
+        </div>
+
+        <div class="category-grid">
+          <a class="category-card design reveal" href="index.html#blog" data-category-link="Design">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 18.5v-13Z" stroke="currentColor" stroke-width="2"></path>
+                <path d="M8 8h8M8 12h5M8 16h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <h3>Design</h3>
+            <p>Systems, hierarchy, interaction patterns, and the details that make digital products feel trustworthy.</p>
+            <span class="category-meta">
+              <span>24 essays</span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+          </a>
+
+          <a class="category-card strategy reveal" href="index.html#blog" data-stagger="1" data-category-link="Strategy">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M5 19V5m0 0h10l-2 4 2 4H5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M19 21v-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <h3>Strategy</h3>
+            <p>Roadmaps, operating cadence, prioritization, and the language teams use to make better bets.</p>
+            <span class="category-meta">
+              <span>31 essays</span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+          </a>
+
+          <a class="category-card growth reveal" href="index.html#blog" data-stagger="2" data-category-link="Growth">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="m4 16 5-5 4 4 7-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M14 7h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <h3>Growth</h3>
+            <p>Retention, positioning, community, and the durable loops that compound beyond launch week.</p>
+            <span class="category-meta">
+              <span>18 essays</span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+          </a>
+
+          <a class="category-card product reveal" href="index.html#blog" data-stagger="3" data-category-link="AI">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3v4m0 10v4M3 12h4m10 0h4M6.34 6.34l2.83 2.83m5.66 5.66 2.83 2.83m0-11.32-2.83 2.83m-5.66 5.66-2.83 2.83" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" stroke="currentColor" stroke-width="2"></path>
+              </svg>
+            </span>
+            <h3>AI</h3>
+            <p>Useful automation, research workflows, evaluation habits, and practical ways to keep quality high.</p>
+            <span class="category-meta">
+              <span>15 essays</span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="author-section section" id="about" aria-labelledby="about-title">
+      <div class="container-wide">
+        <article class="author-card card reveal">
+          <div class="author-portrait">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Portrait of editor Mara Chen in a modern studio" width="760" height="900" loading="lazy">
+            <div class="author-portrait-badge">
+              <strong>Mara Chen</strong>
+              <span>Editor, strategist, and product advisor</span>
+            </div>
+          </div>
+          <div class="author-content">
+            <p class="section-kicker">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              About the editor
+            </p>
+            <h2 class="text-balance" id="about-title">Written by operators, edited for people who build.</h2>
+            <p>
+              Signal &amp; Story is led by Mara Chen, a former product leader and design strategist who has advised seed-stage teams, enterprise platforms, and independent creators. The editorial standard is simple: every piece should help a team make one better decision this week.
+            </p>
+            <div class="author-highlights">
+              <div class="author-highlight">
+                <strong><span data-counter data-target="12">0</span>+</strong>
+                <span>Years advising teams</span>
+              </div>
+              <div class="author-highlight">
+                <strong><span data-counter data-target="180">0</span>+</strong>
+                <span>Essays published</span>
+              </div>
+              <div class="author-highlight">
+                <strong><span data-counter data-target="80">0</span>+</strong>
+                <span>Countries reached</span>
+              </div>
+            </div>
+            <div class="social-links" aria-label="Editorial links">
+              <a class="social-link" href="index.html#newsletter">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4 5h16v14H4V5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                  <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                Newsletter
+              </a>
+              <a class="social-link" href="index.html#blog">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                </svg>
+                Articles
+              </a>
+              <a class="social-link" href="index.html#contact">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                </svg>
+                Contact
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container-wide">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html#home" aria-label="Signal and Story home">
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 16.5c3.6-.9 5.85-3.15 6.75-6.75L13 4l1.25 5.75C15.15 13.35 17.4 15.6 21 16.5c-3.6.9-5.85 3.15-6.75 6.75L13 29l-1.25-5.75C10.85 19.65 8.6 17.4 5 16.5Z" fill="currentColor" transform="translate(-1 -4)"></path>
+              </svg>
+            </span>
+            <span class="logo-text">
+              <span>Signal &amp; Story</span>
+              <span>Editorial Lab</span>
+            </span>
+          </a>
+          <p>Premium editorial insight for teams building useful, beautiful, and resilient digital products.</p>
+          <div class="social-links" aria-label="Footer social links">
+            <a class="social-link" href="index.html#newsletter">Newsletter</a>
+            <a class="social-link" href="index.html#blog">Archive</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h2>Navigate</h2>
+          <ul class="footer-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#blog">Blog</a></li>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="index.html#about">About</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h2>Topics</h2>
+          <ul class="footer-links">
+            <li><a href="index.html#blog">Product Strategy</a></li>
+            <li><a href="index.html#blog">Design Systems</a></li>
+            <li><a href="index.html#blog">AI Workflows</a></li>
+            <li><a href="index.html#blog">Growth Loops</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h2>Get the mini briefing</h2>
+          <form class="footer-form" action="index.html#contact" method="post" novalidate data-newsletter-form>
+            <label class="visually-hidden" for="footer-email">Email address</label>
+            <div class="footer-form-row">
+              <input id="footer-email" name="email" type="email" autocomplete="email" placeholder="Email address" required data-email-input>
+              <button class="btn btn-primary btn-small" type="submit">Join</button>
+            </div>
+            <p class="form-message" data-form-message aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Signal &amp; Story. Built for thoughtful product teams.</p>
+        <div class="footer-bottom-links">
+          <a href="index.html#home">Privacy</a>
+          <a href="index.html#home">Terms</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top" data-back-to-top>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 19V5m-7 7 7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg>
+  </button>
+
+  <div class="toast" role="status" aria-live="polite" data-toast>
+    <strong data-toast-title>Subscribed</strong>
+    <span data-toast-message>Welcome to Signal &amp; Story.</span>
+  </div>
+
+  <script src="/script.js" defer></script>
+</body>
 </html>
